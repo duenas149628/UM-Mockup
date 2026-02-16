@@ -1,0 +1,423 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+html, body {
+    height: 100%;
+}
+
+/* Body vertical borders */
+
+/* Container to keep content inside borders */
+.page-container {
+    max-width: 1200px; 
+    margin: 0 auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+/* Header */
+/* Main Header Container */
+.header {
+    /* Main Background Image for all pages */
+    background-size: cover;
+    background-position: center;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    height: 160px;
+}
+
+/* Base style for the logo containers */
+.header-left, 
+.header-center, 
+.header-right {
+    flex: 1;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain; /* Ensures the logo fits without cutting off */
+}
+
+/* The Left Side Image (Set your global side-logo here) */
+.header-left {
+    background-image: url('https://upload.wikimedia.org/wikipedia/en/a/a8/University_of_Mindanao_Logo.png');
+    background-position: left center;
+    max-height: 80px; /* Smaller than the main logo */
+}
+
+/* The Center Image (The UM Logo) */
+.header-center {
+    background-image: url('https://media.assettype.com/sunstar/2024-03/ad976f9d-4632-4bf7-825e-cd1d5357821a/Untitled_1.jpg?w=1200&h=675&auto=format%2Ccompress&fit=max&enlarge=true');
+    background-position: center;
+}
+
+/* Right side remains a spacer, or you can add a third logo here later */
+.header-right {
+    background-image: url('https://upload.wikimedia.org/wikipedia/en/a/a8/University_of_Mindanao_Logo.png');
+    background-position: right center;
+    max-height: 80px; /* Smaller than the main logo */
+}
+
+/* Responsive adjustment */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+    }
+    .header-left, .header-center {
+        width: 100%;
+        height: 100px;
+        background-position: center;
+    }
+}
+
+/* Navigation */
+.second-header {
+    background-color: maroon; /* UM Red */
+    padding: 15px 0;
+}
+
+.nav {
+    margin-left: 100px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    padding: 10px 25px;
+    color: #ffffff;         /* White text */
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    background-color: maroon;  /* UM Red */
+    transition: all 0.3s ease;
+}
+
+.button:hover {
+    background-color: maroon;   /* Darker red hover */
+    transform: translateY(-2px);
+}
+
+/* Small Buttons */
+.small-btn {
+    margin-top: 15px;
+}
+
+/* Dropdown */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: maroon;  /* UM Red */
+    min-width: 220px;
+    border-radius: 6px;
+    flex-direction: column;
+    padding: 10px 0;
+    z-index: 1000;
+}
+
+.dropdown-content a,
+.dropdown-content p {
+    padding: 10px 20px;
+    display: block;
+    color: #ffffff;             /* White text */
+    text-decoration: none;
+}
+
+.dropdown-content a:hover {
+    background-color: maroon;  /* Darker red hover */
+}
+
+.dropdown:hover .dropdown-content {
+    display: flex;
+}
+
+/* Hero Section */
+.hero-section {
+    display: flex;
+    justify-content: center;
+    padding: 40px 0;
+    background-color: #ffffff;  /* White background */
+    max-width: 100%;
+    margin: 0 auto;
+    box-sizing: border-box;
+        max-width: calc(100% - 400px); /* 200px left + 200px right */
+    margin: 0 auto;
+}
+
+.hero-section img {
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    border-radius: 12px;
+        max-width: calc(100% - 400px); /* 200px left + 200px right */
+    margin: 0 auto;
+}
+
+/* Info Section */
+.info-section {
+    padding: 80px 0;
+    background-color: #fff3e0; /* Light cream/yellow */
+    max-width: 100%;
+    margin: 0 auto;
+    box-sizing: border-box;
+    
+}
+
+.info-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+    
+}
+
+.left img {
+    width: 450px;
+    border-radius: 12px;
+}
+
+.right {
+    max-width: 500px;
+}
+
+.right h2, .right h3 {
+    color: maroon;            /* UM Red headings */
+}
+
+.right p {
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Page Banner */
+.page-banner {
+    padding: 50px 20px;
+    text-align: center;
+    max-width: 100%;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.page-banner h1 {
+    font-size: 36px;
+    color: black;             /* White text */
+    display: inline-block;      /* So background fits the text */
+    padding: 5px 10px;          /* Optional: add space around the text */
+    border-radius: 4px;         /* Optional: rounded corners */
+}
+
+/* Page Layout */
+.page-layout {
+    display: flex;
+    max-width: 1200px;
+    margin: 50px auto;
+    gap: 40px;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    color: maroon;             /* UM Red text */
+    font-size: larger;
+    padding-right: 20px;
+    border-right: 2px solid maroon;
+}
+
+.sidebar h3 {
+    margin-bottom: 15px;
+    color: maroon;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin-bottom: 10px;
+}
+
+.sidebar ul li a {
+    text-decoration: none;
+    color: maroon             /* UM Red links */
+}
+
+.sidebar ul li a:hover {
+    color: maroon;             /* Darker red hover */
+}
+
+/* Main Content */
+.content-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.content-wrapper h2 {
+    margin-bottom: 20px;
+    color: maroon;             /* UM Red headings */
+}
+
+/* Profile Cards */
+.profile-card {
+    width: 220px;
+}
+
+.profile-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.profile-card h4 {
+    margin-bottom: 5px;
+    color: maroon;             /* UM Red names */
+}
+
+.profile-card p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Active Sidebar Page */
+.active-page {
+    font-weight: bold;
+    color: maroon;             /* UM Red active page */
+    font-size: 22px;
+}
+
+.active-page:hover {
+    color: maroon;             /* Darker red */
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .page-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        border-right: none;
+    }
+
+    .profile-card {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .info-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .left img {
+        width: 100%;
+    }
+
+    .header img {
+        height: 90px;
+    }
+}
+    .footer{
+        background-color: maroon;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px 0;
+    }
+    /* Forces the campus name to take up the full width of the content area */
+.campus-section-title {
+    flex: 0 0 100%; 
+    margin-top: 30px;
+    border-bottom: 2px solid maroon;
+    margin-bottom: 20px;
+}
+
+.campus-section-title h2 {
+    color: maroon;
+    font-size: 24px;
+    padding-bottom: 5px;
+}
+
+/* Specific sizing for 3 images per row */
+.campus-gallery {
+    flex: 0 0 calc(33.33% - 20px); /* Takes 1/3 of the space minus the gap */
+    min-width: 250px; /* Prevents them from getting too tiny on tablets */
+}
+
+/* Ensure images look uniform */
+.campus-gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+/* Styling for the Policy List */
+.policy-list {
+    list-style: none; /* Remove default bullets */
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Puts policies in two columns */
+    gap: 15px;
+}
+
+.policy-list li {
+    padding: 10px;
+    background: #f9f9f9;
+    border-left: 4px solid maroon; /* Adds a red accent to each item */
+    transition: 0.3s;
+}
+
+.policy-list li:hover {
+    background: #fff3e0; /* Matches your info section cream color */
+    transform: translateX(5px);
+}
+
+.policy-list a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.policy-list a:hover {
+    color: maroon;
+}
+
+/* Responsive adjustment for the list */
+@media (max-width: 768px) {
+    .policy-list {
+        grid-template-columns: 1fr; /* Stacks to 1 column on mobile */
+    }
+}
